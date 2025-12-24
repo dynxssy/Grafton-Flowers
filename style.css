@@ -1,0 +1,46 @@
+/* Delivery Section Blurred Background */
+#delivery {
+    position: relative;
+    overflow: hidden;
+}
+#delivery::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('https://images.unsplash.com/photo-1596073419667-9d77d59f033f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    filter: blur(18px) brightness(0.85);
+    z-index: 0;
+}
+#delivery > * {
+    position: relative;
+    z-index: 1;
+}
+/* FAQ Section Mobile Centering */
+@media (max-width: 600px) {
+    .faq-section {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        text-align: center;
+    }
+
+    .faq-section h2,
+    .faq-section .subtitle {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .faq-box {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .faq-item {
+        text-align: left;
+    }
+}
